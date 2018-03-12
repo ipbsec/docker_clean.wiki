@@ -1,4 +1,3 @@
-# docker_clean wiki
 
 ## What is it?
 docker_clean is a quick bash script I use frequently to shut down and remove all running docker containers.
